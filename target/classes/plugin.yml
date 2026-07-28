@@ -1,0 +1,31 @@
+name: KezzOptimizer
+version: '3.0-Paper-1.21'
+main: kez.politempire.kezzOptimizer.KezzOptimizer
+api-version: '1.21'
+author: Politempire
+description: Advanced Server Optimization Plugin
+
+commands:
+  kezzoptimizer:
+    description: Главная команда
+    usage: /kezzoptimizer [menu|reload|optimize|killmobs|cleardrops]
+    permission: kezzoptimizer.use
+  ko:
+    description: Сокращенная команда
+    usage: /ko [menu|reload|optimize|killmobs|cleardrops]
+    permission: kezzoptimizer.use
+
+permissions:
+  kezzoptimizer.use:
+    description: Доступ к плагину
+    default: op
+  kezzoptimizer.reload:
+    default: op
+  kezzoptimizer.optimize:
+    default: op
+  kezzoptimizer.killmobs:
+    default: op
+  kezzoptimizer.cleardrops:
+    default: op
+  kezzoptimizer.chunkentity:
+    default: op
