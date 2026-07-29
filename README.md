@@ -2,6 +2,8 @@
 Optimize your Minecraft Server
 
 Power as Minecraft Paper 1.21.1 server (or Purpur and paper-forks core)
+<img width="918" height="759" alt="image" src="https://github.com/user-attachments/assets/b01d2cab-663b-408a-bfe2-4c4b7169ab2b" />
+
 ```
 # KezzOptimizer Configuration
 tpslevels:
